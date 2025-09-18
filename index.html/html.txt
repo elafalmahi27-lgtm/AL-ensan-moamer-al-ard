@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مشروعي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>أهلاً بكم في مشروعي 🌍</h1>
+    <p>موقع يعرض الحضور الإنساني الإيجابي في العالم</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>رؤيتنا</h2>
+      <p>نؤمن أن الإنسان ليس مجرد مسبب للدمار، بل قوة للبناء والإعمار.</p>
+    </section>
+
+    <section>
+      <h2>أمثلة من العالم</h2>
+      <ul>
+        <li>مشاريع الطاقة النظيفة</li>
+        <li>المبادرات الخضراء</li>
+        <li>التعاون الثقافي بين الشعوب</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - مشروع التخرج</p>
+  </footer>
+</body>
+</html>
